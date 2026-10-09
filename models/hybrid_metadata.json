@@ -4,17 +4,17 @@
   "deep_feature_dimensions": 128,
   "fused_feature_dimensions": 1993,
   "pca_components": 256,
-  "pca_explained_variance": 0.8953601121902466,
+  "pca_explained_variance": 0.9015756845474243,
   "svm_kernel": "rbf",
   "svm_C": 10,
   "svm_gamma": "scale",
   "class_weight": "balanced",
   "test_metrics": {
-    "accuracy": 0.9210110584518167,
-    "balanced_accuracy": 0.919557030214243,
-    "f1_macro": 0.9196878827975838
+    "accuracy": 0.9552572706935123,
+    "balanced_accuracy": 0.9452559957958407,
+    "f1_macro": 0.9445596948767152
   },
-  "training_time_seconds": 10.745558491998963,
+  "training_time_seconds": 19.617226454000047,
   "classes": [
     "Cataract",
     "Diabetic Retinopathy",
