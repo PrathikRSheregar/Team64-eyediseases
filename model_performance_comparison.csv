@@ -1,0 +1,77 @@
+Model,accuracy,precision,recall,f1,balanced_accuracy,roc_auc,Source
+hybrid_metadata.json,95.53,-,-,-,94.53,-,hybrid_metadata.json
+efficientnet_metrics.json,86.47,89.08,81.41,83.77,81.41,-,efficientnet_metrics.json
+efficientnet_metrics.json,86.47,-,-,-,-,-,efficientnet_metrics.json
+Cataract,-,94.85,82.69,88.36,-,-,efficientnet_metrics.json
+Diabetic Retinopathy,-,91.76,94.55,93.13,-,-,efficientnet_metrics.json
+Glaucoma,-,87.5,50.99,64.44,-,-,efficientnet_metrics.json
+Normal,-,82.2,97.39,89.15,-,-,efficientnet_metrics.json
+macro avg,-,89.08,81.41,83.77,-,-,efficientnet_metrics.json
+weighted avg,-,87.07,86.47,85.57,-,-,efficientnet_metrics.json
+mobilenet_metrics.json,79.94,81.54,79.67,79.8,79.67,-,mobilenet_metrics.json
+mobilenet_metrics.json,79.94,-,-,-,-,-,mobilenet_metrics.json
+Cataract,-,94.52,88.46,91.39,-,-,mobilenet_metrics.json
+Diabetic Retinopathy,-,78.14,86.67,82.18,-,-,mobilenet_metrics.json
+Glaucoma,-,85.98,60.93,71.32,-,-,mobilenet_metrics.json
+Normal,-,67.51,82.61,74.3,-,-,mobilenet_metrics.json
+macro avg,-,81.54,79.67,79.8,-,-,mobilenet_metrics.json
+weighted avg,-,81.34,79.94,79.86,-,-,mobilenet_metrics.json
+0,87.36,87.15,87.16,-,87.16,-,model_comparison.json
+1,86.26,86.54,86.12,-,86.12,-,model_comparison.json
+2,85.31,86.84,85.03,-,85.03,-,model_comparison.json
+3,84.2,84.23,83.96,-,83.96,-,model_comparison.json
+4,82.62,82.66,82.39,-,82.39,-,model_comparison.json
+5,81.04,81.33,80.71,-,80.71,-,model_comparison.json
+6,79.94,81.54,79.67,-,79.67,-,model_comparison.json
+7,66.67,67.26,66.42,-,66.42,-,model_comparison.json
+ResNet,89.26,-,85.7,86.91,85.7,-,resnet_efficientnet_ensemble_metrics.json
+EfficientNet,86.47,-,81.41,83.77,81.41,-,resnet_efficientnet_ensemble_metrics.json
+ensemble,90.27,-,86.61,87.87,86.61,-,resnet_efficientnet_ensemble_metrics.json
+resnet_metrics.json,89.26,89.33,85.7,86.91,85.7,-,resnet_metrics.json
+resnet_metrics.json,89.26,-,-,-,-,-,resnet_metrics.json
+Cataract,-,98.47,82.69,89.9,-,-,resnet_metrics.json
+Diabetic Retinopathy,-,84.21,96.97,90.14,-,-,resnet_metrics.json
+Glaucoma,-,84.75,66.23,74.35,-,-,resnet_metrics.json
+Normal,-,89.89,96.92,93.27,-,-,resnet_metrics.json
+macro avg,-,89.33,85.7,86.91,-,-,resnet_metrics.json
+weighted avg,-,89.47,89.26,88.91,-,-,resnet_metrics.json
+Decision Tree,73.6,72.36,73.89,71.86,73.89,-,traditional_models_results.json
+Decision Tree,73.6,-,-,-,-,-,traditional_models_results.json
+Cataract,-,70.51,70.51,70.51,-,-,traditional_models_results.json
+Diabetic Retinopathy,-,80.25,78.79,79.51,-,-,traditional_models_results.json
+Glaucoma,-,44.22,73.51,55.22,-,-,traditional_models_results.json
+Normal,-,94.46,72.75,82.2,-,-,traditional_models_results.json
+macro avg,-,72.36,73.89,71.86,-,-,traditional_models_results.json
+weighted avg,-,79.17,73.6,75.11,-,-,traditional_models_results.json
+Random Forest,89.93,89.23,87.44,88.26,87.44,-,traditional_models_results.json
+Random Forest,89.93,-,-,-,-,-,traditional_models_results.json
+Cataract,-,82.5,84.62,83.54,-,-,traditional_models_results.json
+Diabetic Retinopathy,-,99.34,91.52,95.27,-,-,traditional_models_results.json
+Glaucoma,-,83.69,78.15,80.82,-,-,traditional_models_results.json
+Normal,-,91.38,95.5,93.4,-,-,traditional_models_results.json
+macro avg,-,89.23,87.44,88.26,-,-,traditional_models_results.json
+weighted avg,-,90.0,89.93,89.9,-,-,traditional_models_results.json
+SVM,93.06,91.15,92.01,91.52,92.01,-,traditional_models_results.json
+SVM,93.06,-,-,-,-,-,traditional_models_results.json
+Cataract,-,86.93,85.26,86.08,-,-,traditional_models_results.json
+Diabetic Retinopathy,-,99.39,98.79,99.09,-,-,traditional_models_results.json
+Glaucoma,-,80.24,88.74,84.28,-,-,traditional_models_results.json
+Normal,-,98.05,95.26,96.63,-,-,traditional_models_results.json
+macro avg,-,91.15,92.01,91.52,-,-,traditional_models_results.json
+weighted avg,-,93.35,93.06,93.16,-,-,traditional_models_results.json
+KNN,89.82,87.98,88.58,88.24,88.58,-,traditional_models_results.json
+KNN,89.82,-,-,-,-,-,traditional_models_results.json
+Cataract,-,79.64,85.26,82.35,-,-,traditional_models_results.json
+Diabetic Retinopathy,-,98.11,94.55,96.3,-,-,traditional_models_results.json
+Glaucoma,-,79.49,82.12,80.78,-,-,traditional_models_results.json
+Normal,-,94.66,92.42,93.53,-,-,traditional_models_results.json
+macro avg,-,87.98,88.58,88.24,-,-,traditional_models_results.json
+weighted avg,-,90.11,89.82,89.93,-,-,traditional_models_results.json
+Logistic Regression,89.49,87.11,88.49,87.59,88.49,-,traditional_models_results.json
+Logistic Regression,89.49,-,-,-,-,-,traditional_models_results.json
+Cataract,-,82.24,80.13,81.17,-,-,traditional_models_results.json
+Diabetic Retinopathy,-,98.77,97.58,98.17,-,-,traditional_models_results.json
+Glaucoma,-,69.95,84.77,76.65,-,-,traditional_models_results.json
+Normal,-,97.47,91.47,94.38,-,-,traditional_models_results.json
+macro avg,-,87.11,88.49,87.59,-,-,traditional_models_results.json
+weighted avg,-,90.41,89.49,89.78,-,-,traditional_models_results.json
