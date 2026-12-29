@@ -17,6 +17,7 @@ frontend/dist/
 
 # Dataset
 dataset/
+ODIR-5K/
 
 # Uploaded user images
 uploads/*
@@ -29,6 +30,7 @@ uploads/*
 
 # Logs
 *.log
+
 # Old Git history backup
 .git_old/
 
