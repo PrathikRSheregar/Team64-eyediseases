@@ -19,6 +19,7 @@ RUN pip install --no-cache-dir -r /app/ml-requirements.txt
 # top-level packages (PYTHONPATH=/app).
 COPY backend /app/backend
 COPY ml /app/ml
+COPY models /app/models
 
 ENV PYTHONPATH=/app:/app/backend
 WORKDIR /app/backend
